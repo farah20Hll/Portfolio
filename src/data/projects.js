@@ -80,6 +80,66 @@ export const projects = [
       'Processus de paiement simplifié',
       'Dashboard admin'
     ]
+  },
+    {
+    id: 'project-hive',
+    title: 'Project Hive',
+    category: 'SaaS • Collaboration',
+    description: 'Plateforme de gestion de projet collaborative permettant aux équipes de gérer des tâches et projets en temps réel avec interface intuitive et API RESTful.',
+    year: '2024',
+    role: 'Développeuse Full-Stack & UX Designer',
+    problem: 'Les équipes utilisaient des outils séparés pour la communication, gestion des tâches et suivi des projets, entraînant une perte d\'information et un manque de coordination.',
+    solution: 'Une plateforme unifiée avec chat en temps réel, tableau Kanban, et suivi de progression qui augmente la productivité des équipes de 45%.',
+    process: [
+      'Design thinking workshop avec utilisateurs',
+      'Prototypage des flux de collaboration',
+      'Architecture microservices',
+      'Développement frontend Vue.js',
+      'Backend Node.js avec MongoDB',
+      'Tests utilisateurs & itérations'
+    ],
+    tools: ['Vue.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Figma', 'Tailwind CSS'],
+    tags: ['Vue.js', 'Node.js', 'MongoDB', 'Real-time', 'SaaS'],
+    githubUrl: 'https://github.com/farah20HII',
+    features: [
+      'Tableau Kanban drag-and-drop',
+      'Chat en temps réel avec Socket.io',
+      'API RESTful complète',
+      'Notifications push',
+      'Rapports d\'avancement',
+      'Interface dark/light mode'
+    ]
+  },
+  
+  {
+    id: 'jumpy-cat',
+    title: 'Jumpy Cat Game',
+    category: 'Game • Frontend',
+    description: 'Jeu 2D dans lequel un chat doit sauter par-dessus des obstacles. Développé avec JavaScript vanilla et Tailwind CSS pour les animations.',
+    year: '2023',
+    role: 'Frontend Developer & Game Designer',
+    problem: 'Besoin d\'un projet ludique pour pratiquer les animations CSS et la logique JavaScript tout en créant une expérience engageante.',
+    solution: 'Jeu avec physique réaliste, scores, niveaux de difficulté et design pixel-art entièrement codé avec JavaScript vanilla.',
+    process: [
+      'Conceptualisation du gameplay',
+      'Design des sprites en CSS',
+      'Programmation de la physique de saut',
+      'Implémentation du système de score',
+      'Optimisation des performances',
+      'Tests de gameplay'
+    ],
+    tools: ['JavaScript', 'HTML5 Canvas', 'Tailwind CSS', 'CSS Animations', 'Git'],
+    tags: ['Game Dev', 'JavaScript', 'CSS Animations', 'Frontend'],
+    githubUrl: 'https://github.com/farah20HII',
+    liveUrl: '#', // Tu pourras ajouter un lien direct au jeu
+    features: [
+      'Physique de saut réaliste',
+      'Système de score avec high score',
+      '3 niveaux de difficulté',
+      'Animations fluides CSS',
+      'Design responsive',
+      'Contrôles clavier/tactile'
+    ]
   }
 ];
 
